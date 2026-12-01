@@ -1,0 +1,7 @@
+Rebuilding the Windows installer
+--------------------------------
+1. Install NSIS (https://nsis.sourceforge.io) - Windows: winget install NSIS.NSIS
+2. Put your freshly built log-parity.exe in this folder next to log-parity.nsi.
+3. Run:  makensis /DVERSION=0.3.0 log-parity.nsi
+4. Copy log-parity-setup.exe into site/downloads/, regenerate SHA256SUMS.txt
+   (certutil -hashfile <file> SHA256), and update the version text in site/index.html.

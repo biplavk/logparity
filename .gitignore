@@ -1,0 +1,15 @@
+# test and sample data
+testlogs/
+*.log
+store/
+gotmp/
+
+# build output and downloads
+release/
+*.exe
+*.tar.gz
+*.zip
+
+# local configs that may contain credentials
+targets.json
+targets-*.json
